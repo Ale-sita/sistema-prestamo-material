@@ -23,7 +23,7 @@ try {
     // El dsn dice: tipo de base (mysql), servidor, nombre de la base
     // y juego de caracteres (utf8mb4 = acentos y ñ correctos).
     $conexion = new PDO(
-        'mysql:host=' . DB_HOST . ';dbname=' . DB_NOMBRE . ';charset=utf8mb4',
+        'mysql:host=' . DB_HOST . ';port=' . DB_PUERTO . ';dbname=' . DB_NOMBRE . ';charset=utf8mb4',
         DB_USUARIO,
         DB_CLAVE
     );
