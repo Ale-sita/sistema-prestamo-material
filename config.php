@@ -37,10 +37,11 @@ if (APP_ENTORNO == 'produccion') {
 // ===== SECCIÓN 4 · PARÁMETROS DE CONEXIÓN (paso 3) =====
 // Son los de XAMPP recién instalado. En un servidor real cambian,
 // y por eso viven aquí: solo se corrigen en ESTE archivo.
-define('DB_HOST',    '127.0.0.1');   // dónde está MySQL (esta misma PC)
-define('DB_NOMBRE',  'prestamos');   // la base que crea sql/estructura.sql
-define('DB_USUARIO', 'root');        // usuario de MySQL en XAMPP
-define('DB_CLAVE',   '');            // en XAMPP root no tiene contraseña
+define('DB_HOST',    'mysql-96c9f3a-prestamos123.b.aivencloud.com');
+define('DB_PUERTO',  '20894');
+define('DB_NOMBRE',  'defaultdb');
+define('DB_USUARIO', 'avnadmin');
+define('DB_CLAVE',   'AVNS_alyQMgY0sxvtGeUvEQk');
 // ===== SECCIÓN 5 · SESIÓN (paso 9) =====
  // La sesión permite que el servidor RECUERDE quién entró, de una página a otra.
  // Debe iniciarse antes de que la página escriba cualquier cosa.
